@@ -1,6 +1,6 @@
 # Savepoint
 
-Live at https://athanmaxxing.github.io/GameTracker/
+Live at https://athanmaxxing.github.io/GameHub/
 
 A game tracker for the browser and the phone: backlog, wishlist, ratings, notes, release calendar and stats.
 
@@ -20,7 +20,7 @@ It uses the same Supabase project as ProjectHub and DashMaxx, with its own table
 
 1. In Supabase, open SQL Editor, paste `supabase/schema.sql` and run it.
 2. Put the project URL and the anon key in `.env.local`.
-3. In Authentication → URL Configuration, add `https://athanmaxxing.github.io/GameTracker/` to the redirect URLs, so the links in emails come back to the app.
+3. In Authentication → URL Configuration, add `https://athanmaxxing.github.io/GameHub/` to the redirect URLs, so the links in emails come back to the app.
 4. Build and deploy again. Logging in is under Settings in the app.
 
 ## 2. IGDB as the game list
